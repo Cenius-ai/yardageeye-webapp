@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yardageeye"
+version = "1.0.0"
+description = "Quilt fabric bolt stock by colorway, cut-list yardage from block dimensions, and low-yardage restock flags"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+yardageeye = "yardageeye:main"
+
+[tool.setuptools]
+py-modules = ["yardageeye"]
